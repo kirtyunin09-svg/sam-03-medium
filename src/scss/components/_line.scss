@@ -1,0 +1,35 @@
+@use '../abstracts/tokens' as t;
+@use '../abstracts/mixins' as m;
+
+.line {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: t.$space-lg;
+
+    &__header {
+        display: flex;
+        flex-wrap: wrap;
+        gap: t.$space-sm;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: t.$space-lg;
+    }
+
+    &__title {
+        font-size: 1.5rem;
+    }
+
+    &__grid {
+        display: grid;
+        gap: t.$space-md;
+        grid-template-columns: 1fr;
+
+        @include m.from(768px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @include m.from(1200px) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+}
