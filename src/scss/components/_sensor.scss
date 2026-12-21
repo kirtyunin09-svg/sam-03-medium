@@ -1,0 +1,44 @@
+@use '../abstracts/tokens' as t;
+@use '../abstracts/mixins' as m;
+
+.sensor {
+    @include m.panel;
+
+    &__name {
+        font-size: 0.875rem;
+        color: t.$color-muted;
+    }
+
+    &__reading {
+        font-size: 2rem;
+        font-weight: 700;
+        color: t.$color-text;
+    }
+
+    &__unit {
+        font-size: 0.875rem;
+        color: t.$color-muted;
+    }
+
+    // Модификаторы состояния
+    &--norm {
+        @include m.state-border(t.$color-success);
+    }
+
+    &--warn {
+        @include m.state-border(t.$color-warning);
+    }
+
+    &--alarm {
+        @include m.state-border(t.$color-danger);
+    }
+
+    // Модификаторы размера
+    &--compact {
+        @include m.size(t.$space-sm);
+    }
+
+    &--wide {
+        @include m.size(t.$space-lg);
+    }
+}
