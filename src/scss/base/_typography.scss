@@ -1,0 +1,19 @@
+@use '../abstracts/tokens' as t;
+@use '../abstracts/functions' as f;
+
+body {
+    font-size: f.rem(16px);
+    line-height: 1.5;
+}
+
+h1 {
+    font-size: f.fluid(1.5rem, 2.25rem);
+}
+
+h2 {
+    font-size: f.rem(20px);
+}
+
+h3 {
+    font-size: f.rem(18px);
+}
