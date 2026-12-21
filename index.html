@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Панель управления производственной линией · Вариант 12</title>
+</head>
+<body>
+    <main class="line">
+        <header class="line__header">
+            <h1 class="line__title">Производственная линия № 3</h1>
+        </header>
+
+        <div class="line__grid">
+            <article class="stage stage--norm">
+                <h2 class="stage__title">Этап 1 · Подготовка</h2>
+                <p class="stage__value">Выполнен</p>
+                <p class="stage__hint">Длительность: 12 мин</p>
+            </article>
+
+            <article class="stage stage--warn stage--compact">
+                <h2 class="stage__title">Этап 2 · Сборка</h2>
+                <p class="stage__value">В процессе</p>
+                <p class="stage__hint">Задержка: 3 мин</p>
+            </article>
+
+            <article class="stage stage--alarm stage--wide">
+                <h2 class="stage__title">Этап 3 · Контроль</h2>
+                <p class="stage__value">Остановлен</p>
+                <p class="stage__hint">Причина: превышение брака</p>
+            </article>
+
+            <article class="sensor sensor--norm">
+                <p class="sensor__name">Температура</p>
+                <p class="sensor__reading">84 <span class="sensor__unit">°C</span></p>
+            </article>
+
+            <article class="sensor sensor--warn sensor--compact">
+                <p class="sensor__name">Давление</p>
+                <p class="sensor__reading">6.2 <span class="sensor__unit">бар</span></p>
+            </article>
+
+            <article class="sensor sensor--alarm sensor--wide">
+                <p class="sensor__name">Вибрация</p>
+                <p class="sensor__reading">12.8 <span class="sensor__unit">мм/с</span></p>
+            </article>
+
+            <article class="defect defect--norm">
+                <h2 class="defect__title">Брак за смену</h2>
+                <p class="defect__count">2 шт.</p>
+            </article>
+
+            <article class="defect defect--warn defect--compact">
+                <h2 class="defect__title">Брак за час</h2>
+                <p class="defect__count">1 шт.</p>
+            </article>
+
+            <article class="defect defect--alarm defect--wide">
+                <h2 class="defect__title">Критический брак</h2>
+                <p class="defect__count">5 шт.</p>
+            </article>
+        </div>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
