@@ -1,0 +1,25 @@
+// Дизайн-токены панели управления производственной линией
+$color-bg: #0f172a;
+$color-surface: #1e293b;
+$color-primary: #1f6feb;
+$color-success: #2ea043;
+$color-warning: #d97706;
+$color-danger: #e5484d;
+$color-text: #e6edf3;
+$color-muted: #8b98a9;
+
+$space-unit: 8px;
+$space-sm: $space-unit;
+$space-md: $space-unit * 2;
+$space-lg: $space-unit * 3;
+
+$radius-md: 8px;
+$font-family-main: 'Segoe UI', Tahoma, sans-serif;
+$font-size-base: 16px;
+
+// Карта статусов для генерации через @each
+$statuses: (
+    'norm': $color-success,
+    'warn': $color-warning,
+    'alarm': $color-danger
+);
