@@ -1,0 +1,33 @@
+@use '../abstracts/tokens' as t;
+@use '../abstracts/mixins' as m;
+
+.defect {
+    @include m.panel;
+
+    &__title {
+        font-size: 1rem;
+        color: t.$color-text;
+    }
+
+    &__count {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: t.$color-danger;
+    }
+
+    // Генерация классов статусов циклом @each по карте
+    @each $name, $color in t.$statuses {
+        &--#{$name} {
+            @include m.state-border($color);
+        }
+    }
+
+    &--compact {
+        @include m.size(t.$space-sm);
+    }
+
+    &--wide {
+        @include m.size(t.$space-lg);
+        grid-column: 1 / -1;
+    }
+}
