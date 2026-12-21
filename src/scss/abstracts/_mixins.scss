@@ -1,0 +1,28 @@
+@use 'sass:color';
+@use 'tokens' as t;
+
+// Карточка с параметрами и значениями по умолчанию
+@mixin panel($padding: t.$space-md, $bg: t.$color-surface) {
+    background: $bg;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: t.$radius-md;
+    padding: $padding;
+}
+
+// Состояние: цветная левая граница + осветление фона
+@mixin state-border($color) {
+    border-left: 4px solid $color;
+    background: color.adjust(t.$color-surface, $lightness: 3%);
+}
+
+// Размер: компактный / расширенный
+@mixin size($padding: t.$space-md) {
+    padding: $padding;
+}
+
+// Media query Mobile First с @content
+@mixin from($width) {
+    @media (min-width: $width) {
+        @content;
+    }
+}
